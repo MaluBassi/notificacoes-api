@@ -14,6 +14,19 @@ return res.status(404).json({ erro: "Evento não encontrado" });
 }
 res.json(evento);
 }
+// 1. Nome não pode ser vazio (só espaços)
+if (!nome || nome.trim() === "") {
+    return res.status(400).json({
+        erro: "O nome do evento não pode estar vazio."
+    });
+}
+
+// 2. Capacidade deve ser um número positivo (se informada)
+if (capacidade !== undefined && (isNaN(capacidade) || capacidade <= 0)) {
+    return res.status(400).json({
+        erro: "A capacidade deve ser um número positivo."
+    });
+}
 // POST /eventos — criar novo
 function store(req, res) {
 const { nome, descricao, data, local, capacidade } = req.body;
