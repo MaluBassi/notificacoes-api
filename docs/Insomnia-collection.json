@@ -1,158 +1,397 @@
-type: collection.insomnia.rest/5.0
-schema_version: "5.1"
-name: Notificações API
-meta:
-  id: wrk_18095ab6ad1d47f5a1530f154c600557
-  created: 1772712382666
-  modified: 1772712382666
-  description: ""
-collection:
-  - name: "Eventos "
-    meta:
-      id: fld_2a29cc4da5a247bea788c0f77b442122
-      created: 1772713006846
-      modified: 1772713006846
-      sortKey: -1772713006846
-      description: ""
-    children:
-      - url: http://localhost:3000/eventos
-        name: Listar todos os eventos
-        meta:
-          id: req_c0a23a5cdf60404288767f9bcf8bcd6f
-          created: 1772712429613
-          modified: 1772713031341
-          isPrivate: false
-          description: ""
-          sortKey: -1772713015015
-        method: GET
-        headers:
-          - name: User-Agent
-            value: insomnia/11.6.0
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:3000/eventos/1
-        name: "Buscar evento por ID "
-        meta:
-          id: req_11aa19199f47450e9586094b36167045
-          created: 1772712486018
-          modified: 1772713041127
-          isPrivate: false
-          description: ""
-          sortKey: -1772713015115
-        method: GET
-        headers:
-          - name: User-Agent
-            value: insomnia/11.6.0
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:3000/eventos
-        name: "Criar Evento "
-        meta:
-          id: req_71303427820e40d691fdc6c898a1135b
-          created: 1772712542849
-          modified: 1772713022963
-          isPrivate: false
-          description: ""
-          sortKey: -1772713014915
-        method: POST
-        body:
-          mimeType: application/json
-          text: |-
-            {
-            "nome": "Palestra sobre APIs REST",
-            "descricao": "Como construir APIs profissionais",
-            "data": "2025-10-10",
-            "local": "SENAI - Sala 5",
-            "capacidade": 50
-            }
-        headers:
-          - name: Content-Type
-            value: application/json
-          - name: User-Agent
-            value: insomnia/11.6.0
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:3000/eventos/3
-        name: Atualizar um evento
-        meta:
-          id: req_7b71239996974e989b74428be349c569
-          created: 1772712598025
-          modified: 1772713014732
-          isPrivate: false
-          description: ""
-          sortKey: -1772713014715
-        method: PUT
-        body:
-          mimeType: application/json
-          text: |-
-            {
-            	"nome": "Palestra sobre APIs REST (Atualizado)",
-            	"capacidade": 80
-            }
-        headers:
-          - name: Content-Type
-            value: application/json
-          - name: User-Agent
-            value: insomnia/11.6.0
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-      - url: http://localhost:3000/eventos/3
-        name: "Deletar um evento "
-        meta:
-          id: req_00c699f949ef4c0a9cc9a10e69e00bd6
-          created: 1772712760399
-          modified: 1772713019705
-          isPrivate: false
-          description: ""
-          sortKey: -1772713014815
-        method: DELETE
-        headers:
-          - name: User-Agent
-            value: insomnia/12.4.0
-            description: ""
-            disabled: false
-        settings:
-          renderRequestBody: true
-          encodeUrl: true
-          followRedirects: global
-          cookies:
-            send: true
-            store: true
-          rebuildPath: true
-cookieJar:
-  name: Default Jar
-  meta:
-    id: jar_a1118454933fb770906b5ce9d91b373b6207f189
-    created: 1772712382670
-    modified: 1772712382670
-environments:
-  name: Base Environment
-  meta:
-    id: env_a1118454933fb770906b5ce9d91b373b6207f189
-    created: 1772712382668
-    modified: 1772712382668
-    isPrivate: false
+{
+	"log": {
+		"version": "1.2",
+		"creator": {
+			"name": "Insomnia REST Client",
+			"version": "insomnia.desktop.app:v12.4.0"
+		},
+		"entries": [
+			{
+				"startedDateTime": "2026-03-05T17:22:34.346Z",
+				"time": 1.729,
+				"request": {
+					"method": "GET",
+					"url": "http://localhost:3000/eventos/1",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "User-Agent",
+							"value": "insomnia/11.6.0"
+						}
+					],
+					"queryString": [],
+					"postData": {
+						"mimeType": "",
+						"text": ""
+					},
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"response": {
+					"status": 200,
+					"statusText": "OK",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"name": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"name": "Content-Length",
+							"value": "136"
+						},
+						{
+							"name": "ETag",
+							"value": "W/\"88-yZ+Mfs3k1SfYeKIuKs3f32a8wsM\""
+						},
+						{
+							"name": "Date",
+							"value": "Thu, 05 Mar 2026 12:08:38 GMT"
+						},
+						{
+							"name": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"name": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"content": {
+						"size": 136,
+						"mimeType": "application/json; charset=utf-8",
+						"text": "{\"id\":1,\"nome\":\"Workshop de Node.js\",\"descricao\":\"Aprenda Node.js do zero\",\"data\":\"2025-08-15\",\"local\":\"SENAI - Sala 3\",\"capacidade\":30}"
+					},
+					"redirectURL": "",
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"cache": {},
+				"timings": {
+					"blocked": -1,
+					"dns": -1,
+					"connect": -1,
+					"send": 0,
+					"wait": 1.729,
+					"receive": 0,
+					"ssl": -1
+				},
+				"comment": "Buscar evento por ID "
+			},
+			{
+				"startedDateTime": "2026-03-05T17:22:34.346Z",
+				"time": 6.791,
+				"request": {
+					"method": "GET",
+					"url": "http://localhost:3000/eventos",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "User-Agent",
+							"value": "insomnia/11.6.0"
+						}
+					],
+					"queryString": [],
+					"postData": {
+						"mimeType": "",
+						"text": ""
+					},
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"response": {
+					"status": 200,
+					"statusText": "OK",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"name": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"name": "Content-Length",
+							"value": "283"
+						},
+						{
+							"name": "ETag",
+							"value": "W/\"11b-z8FvIeQPP5FrQ8YHxV5WHND2JwI\""
+						},
+						{
+							"name": "Date",
+							"value": "Thu, 05 Mar 2026 12:07:41 GMT"
+						},
+						{
+							"name": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"name": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"content": {
+						"size": 283,
+						"mimeType": "application/json; charset=utf-8",
+						"text": "[{\"id\":1,\"nome\":\"Workshop de Node.js\",\"descricao\":\"Aprenda Node.js do zero\",\"data\":\"2025-08-15\",\"local\":\"SENAI - Sala 3\",\"capacidade\":30},{\"id\":2,\"nome\":\"Hackathon SENAI 2025\",\"descricao\":\"Maratona de programação\",\"data\":\"2025-09-20\",\"local\":\"SENAI - Auditório\",\"capacidade\":100}]"
+					},
+					"redirectURL": "",
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"cache": {},
+				"timings": {
+					"blocked": -1,
+					"dns": -1,
+					"connect": -1,
+					"send": 0,
+					"wait": 6.791,
+					"receive": 0,
+					"ssl": -1
+				},
+				"comment": "Listar todos os eventos"
+			},
+			{
+				"startedDateTime": "2026-03-05T17:22:34.346Z",
+				"time": 2.0349999999999997,
+				"request": {
+					"method": "POST",
+					"url": "http://localhost:3000/eventos",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"name": "User-Agent",
+							"value": "insomnia/11.6.0"
+						}
+					],
+					"queryString": [],
+					"postData": {
+						"mimeType": "application/json",
+						"text": "{\n\"nome\": \"Palestra sobre APIs REST\",\n\"descricao\": \"Como construir APIs profissionais\",\n\"data\": \"2025-10-10\",\n\"local\": \"SENAI - Sala 5\",\n\"capacidade\": 50\n}"
+					},
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"response": {
+					"status": 201,
+					"statusText": "Created",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"name": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"name": "Content-Length",
+							"value": "151"
+						},
+						{
+							"name": "ETag",
+							"value": "W/\"97-RG5gZ2N3h9BuMuGXzUzsKYRlYCQ\""
+						},
+						{
+							"name": "Date",
+							"value": "Thu, 05 Mar 2026 12:09:48 GMT"
+						},
+						{
+							"name": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"name": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"content": {
+						"size": 151,
+						"mimeType": "application/json; charset=utf-8",
+						"text": "{\"id\":3,\"nome\":\"Palestra sobre APIs REST\",\"descricao\":\"Como construir APIs profissionais\",\"data\":\"2025-10-10\",\"local\":\"SENAI - Sala 5\",\"capacidade\":50}"
+					},
+					"redirectURL": "",
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"cache": {},
+				"timings": {
+					"blocked": -1,
+					"dns": -1,
+					"connect": -1,
+					"send": 0,
+					"wait": 2.0349999999999997,
+					"receive": 0,
+					"ssl": -1
+				},
+				"comment": "Criar Evento "
+			},
+			{
+				"startedDateTime": "2026-03-05T17:22:34.346Z",
+				"time": 1.7630000000000001,
+				"request": {
+					"method": "DELETE",
+					"url": "http://localhost:3000/eventos/3",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "User-Agent",
+							"value": "insomnia/12.4.0"
+						}
+					],
+					"queryString": [],
+					"postData": {
+						"mimeType": "",
+						"text": ""
+					},
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"response": {
+					"status": 204,
+					"statusText": "No Content",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"name": "Date",
+							"value": "Thu, 05 Mar 2026 12:13:01 GMT"
+						},
+						{
+							"name": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"name": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"content": {
+						"size": 0,
+						"mimeType": "",
+						"text": ""
+					},
+					"redirectURL": "",
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"cache": {},
+				"timings": {
+					"blocked": -1,
+					"dns": -1,
+					"connect": -1,
+					"send": 0,
+					"wait": 1.7630000000000001,
+					"receive": 0,
+					"ssl": -1
+				},
+				"comment": "Deletar um evento "
+			},
+			{
+				"startedDateTime": "2026-03-05T17:22:34.346Z",
+				"time": 2.114,
+				"request": {
+					"method": "PUT",
+					"url": "http://localhost:3000/eventos/3",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"name": "User-Agent",
+							"value": "insomnia/11.6.0"
+						}
+					],
+					"queryString": [],
+					"postData": {
+						"mimeType": "application/json",
+						"text": "{\n\t\"nome\": \"Palestra sobre APIs REST (Atualizado)\",\n\t\"capacidade\": 80\n}"
+					},
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"response": {
+					"status": 200,
+					"statusText": "OK",
+					"httpVersion": "HTTP/1.1",
+					"cookies": [],
+					"headers": [
+						{
+							"name": "X-Powered-By",
+							"value": "Express"
+						},
+						{
+							"name": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"name": "Content-Length",
+							"value": "164"
+						},
+						{
+							"name": "ETag",
+							"value": "W/\"a4-BT22X8NtWDf19Uyx8s30jZ9/mQU\""
+						},
+						{
+							"name": "Date",
+							"value": "Thu, 05 Mar 2026 12:12:24 GMT"
+						},
+						{
+							"name": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"name": "Keep-Alive",
+							"value": "timeout=5"
+						}
+					],
+					"content": {
+						"size": 164,
+						"mimeType": "application/json; charset=utf-8",
+						"text": "{\"id\":3,\"nome\":\"Palestra sobre APIs REST (Atualizado)\",\"descricao\":\"Como construir APIs profissionais\",\"data\":\"2025-10-10\",\"local\":\"SENAI - Sala 5\",\"capacidade\":80}"
+					},
+					"redirectURL": "",
+					"headersSize": -1,
+					"bodySize": -1
+				},
+				"cache": {},
+				"timings": {
+					"blocked": -1,
+					"dns": -1,
+					"connect": -1,
+					"send": 0,
+					"wait": 2.114,
+					"receive": 0,
+					"ssl": -1
+				},
+				"comment": "Atualizar um evento"
+			}
+		]
+	}
+}
