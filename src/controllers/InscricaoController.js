@@ -49,7 +49,7 @@ function cancelar(req, res) {
   if (!inscricao) {
     return res.status(404).json({ erro: "Inscrição não encontrada" });
   }
-
+  
   // Se retornar a inscrição, responda com ela
   res.json(inscricao);
 }
