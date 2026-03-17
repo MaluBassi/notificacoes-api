@@ -1,9 +1,12 @@
 // src/app.js
 const express = require("express");
 const app = express();
+const swaggerUi = require("swagger-ui-express");
+const swaggerSpec = require("./swagger");
 
 // Middleware para ler JSON no body
 app.use(express.json());
+app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 // Importar rotas
 const eventoRoutes = require("./routes/eventoRoutes");
@@ -14,6 +17,7 @@ const inscricaoRoutes = require("./routes/inscricaoRoutes");
 app.use("/eventos", eventoRoutes);
 app.use("/participantes", participanteRoutes);
 app.use("/inscricoes", inscricaoRoutes);
+
 
 // Rota raiz (informativa)
 app.get("/", (req, res) => {
